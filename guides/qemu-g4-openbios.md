@@ -11,8 +11,9 @@ This build emulates a Power Mac G4 (QEMU's `mac99` machine) with up to 2 GB of m
 
 It runs:
 
-- Mac OS 9.1 and 9.2
-- Mac OS X 10.1 to 10.5 (Leopard)
+- Mac OS 9.0.4 to 9.2
+- Mac OS X 10.0 to 10.5 (Leopard)
+- various PowerPC Linux distributions
 
 Everything is set up and started from a launcher, "Qemu-system-ppc G4 Openbios GUI". You don't need to write command lines, but the launcher always shows the command it runs.
 
@@ -25,7 +26,7 @@ Everything is set up and started from a launcher, "Qemu-system-ppc G4 Openbios G
   - `ati_rage128pro_136_agp.rom` for Mac OS 9.
   - `ati_radeon_9800xt_123.rom` for Mac OS X 10.3 to 10.5.
   - Put them in the build's folder. Without them the machine uses QEMU's plain VGA display.
-- **An install CD image** of Mac OS 9.1/9.2 or Mac OS X 10.1 to 10.5 (.iso, .toast, .cdr or .dmg). The launcher makes the empty hard disk for you.
+- **An install CD image** of Mac OS 9.0.4 to 9.2, Mac OS X 10.0 to 10.5 or a PowerPC Linux distribution (.iso, .toast, .cdr or .dmg). The launcher makes the empty hard disk for you.
 
 ## Installation
 
