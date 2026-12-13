@@ -97,7 +97,7 @@ A folder of the host, shared with the Mac.
 
 - **Mac OS volume (virtio-9p):** the folder appears on the Mac's desktop as a disk, read and write, with file types and resource forks.
   - Mac OS 8.6 to 9.2: tick **Load the Mac OS 9 driver at startup**. Not with the Radeon 9800.
-  - Mac OS X 10.4 and 10.5: install **osx9p** from `osx9p-1.1.1.iso` in the build's folder (attach it as a CD).
+  - Mac OS X 10.3 to 10.5: install **osx9p** from `osx9p-1.1.1.iso` in the build's folder (attach it as a CD).
 - **Serve over FTP:** the folder is also served over FTP. In the Mac, connect to `ftp://10.0.2.2/` (default network mode).
 
 ![Mac OS 9.2 with the shared folder ("Host") on the desktop](images/g4ob_os92_desktop.png)

@@ -25,7 +25,7 @@ Each guide explains how to download, install and set up the build.
 | SheepShaver | Mac OS 7.5.2 to 9.2 | [SheepShaver](guides/sheepshaver.html) | [Releases](https://github.com/cat7/macemu-cat7/releases?q=sheepshaver&expanded=true) |
 | QEMU Power Mac G3 (beige, Apple ROM) | Mac OS 8 to 9.2, Mac OS X 10.0 to 10.2 | [QEMU G3](guides/qemu-g3.html) | [Releases](https://github.com/cat7/qemu/releases?q=G3-rom&expanded=true) |
 | QEMU Power Mac G4 (OpenBIOS) | Mac OS 9.0.4 to 9.2, Mac OS X 10.0 to 10.5, Linux | [QEMU G4](guides/qemu-g4-openbios.html) | [Releases](https://github.com/cat7/qemu/releases?q=G4-openbios&expanded=true) |
-| QEMU Power Mac G5 (OpenBIOS) | Mac OS X 10.3.9 to 10.5 | [QEMU G5](guides/qemu-g5-openbios.html) | [Releases](https://github.com/cat7/qemu/releases?q=G5-openbios&expanded=true) |
+| QEMU Power Mac G5 (OpenBIOS) | Mac OS X 10.3.9 to 10.5, Linux | [QEMU G5](guides/qemu-g5-openbios.html) | [Releases](https://github.com/cat7/qemu/releases?q=G5-openbios&expanded=true) |
 | QEMU Apple Network Server 700/200 | AIX 4.1.5, Mac OS 8.5, Windows NT 4.0 | [QEMU ANS](guides/qemu-ans.html) | [Releases](https://github.com/cat7/ANS-rom/releases) |
 
 ## Intel
