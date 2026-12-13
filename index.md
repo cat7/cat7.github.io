@@ -16,7 +16,7 @@ Each guide explains how to download, install and set up the build.
 | Build | Runs | Guide | Download |
 |---|---|---|---|
 | Basilisk II | System 7 to Mac OS 8.1 | [Basilisk II](guides/basiliskii.html) | [Releases](https://github.com/cat7/macemu-cat7/releases?q=basiliskii&expanded=true) |
-| QEMU 68k Macs (Macintosh II to Quadra) | System 7, A/UX 3.0.1 | [QEMU 68k](guides/qemu-m68k.html) | [Releases](https://github.com/cat7/m68k-rom/releases) |
+| QEMU 68k Macs (Macintosh II to Quadra) | System 7 to Mac OS 8.1, A/UX 3.0.1 | [QEMU 68k](guides/qemu-m68k.html) | [Releases](https://github.com/cat7/m68k-rom/releases) |
 
 ## PowerPC
 
