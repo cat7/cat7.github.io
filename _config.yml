@@ -1,0 +1,7 @@
+title: Emulate a Mac
+description: >-
+  Builds of QEMU, SheepShaver and Basilisk II for running classic and Intel
+  Mac OS on macOS and Windows hosts, with guides.
+theme: minima
+header_pages:
+  - index.md
